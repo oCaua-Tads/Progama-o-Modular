@@ -1,0 +1,13 @@
+{
+  "name": "poliformica",
+  "version": "1.0.0",
+  "description": "Trabalho de Prog. Modular; Fun\u00e7\u00f5es Polim\u00f3rficas",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Caua Landa",
+  "license": "ISC"
+}
